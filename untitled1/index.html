@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Задача N Ферзів</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Задача N Ферзів</h1>
+
+  <div class="controls">
+    <label for="sizeSelect">Розмір дошки:</label>
+    <select id="sizeSelect">
+      <option value="8">8×8</option>
+      <option value="16">16×16</option>
+      <option value="32">32×32</option>
+    </select>
+    <button id="startBtn">Знайти розв'язок</button>
+  </div>
+
+  <div class="meta">
+    <span id="algoLabel" class="algo-label"></span>
+  </div>
+
+  <div id="status" class="status"></div>
+
+  <div id="board"></div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
